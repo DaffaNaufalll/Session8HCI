@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title></title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Session 8: JavaScript Fundamentals</h1>
+  <form id="assignmentForm" onsubmit="runAssignment(); return false;">
+    <fieldset>
+      <legend>Countries</legend>
+      <label>
+        Countries (use commas):<br>
+        <input type="text" id="countries" value="">
+      </label>
+      <br>
+      <label>
+        Add Country 1:
+        <input type="text" id="addCountry1" value="">
+      </label>
+      <label>
+        Add Country 2:
+        <input type="text" id="addCountry2" value="">
+      </label>
+    </fieldset>
+    <fieldset>
+      <legend>Student</legend>
+      <label>
+        Name: <input type="text" id="studentName" value="">
+      </label>
+      <label>
+        Age: <input type="number" id="studentAge" value="" min="0">
+      </label>
+      <label>
+        Major: <input type="text" id="studentMajor" value="">
+      </label>
+      <label>
+        University: <input type="text" id="studentUniversity" value="">
+      </label>
+    </fieldset>
+    <fieldset>
+      <legend>Car</legend>
+      <label>
+        Brand: <input type="text" id="carBrand" value="">
+      </label>
+      <label>
+        Model: <input type="text" id="carModel" value="">
+      </label>
+      <label>
+        Year: <input type="number" id="carYear" value="" min="1900">
+      </label>
+    </fieldset>
+    <fieldset>
+      <legend>Calculation</legend>
+      <label>
+        Price: <input type="number" id="price" value="" min="0">
+      </label>
+      <label>
+        Quantity: <input type="number" id="quantity" value="" min="1">
+      </label>
+    </fieldset>
+    <button type="submit">Run Assignment</button>
+  </form>
+  <pre id="output"></pre>
+  <script src="script.js"></script>
+</body>
+</html>
